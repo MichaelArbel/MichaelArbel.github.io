@@ -1,5 +1,15 @@
 [
   {
+    "title": "On Generalization in Bilevel Least Squares with Overparameterized Neural Networks",
+    "author": "Fares El Khoury and Edouard Pauwels and Samuel Vaiter and Michael Arbel",
+    "venue": "arXiv preprint arXiv:2611.10803",
+    "year": "2026",
+    "month": "11",
+    "url": "https://arxiv.org/abs/2611.10803",
+    "type": "article",
+    "category": "preprint"
+  },
+  {
     "title": "Flow Matching Calibration for Simulation-Based Inference under Model Misspecification",
     "author": "Pierre-Louis Ruhlmann and Michael Arbel and Florence Forbes and Pedro L. C. Rodrigues",
     "venue": "ICML 2026",
