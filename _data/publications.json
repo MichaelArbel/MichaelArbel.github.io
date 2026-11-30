@@ -1,5 +1,15 @@
 [
   {
+    "title": "InducedTFMs: A Family of Sub-Quadratic Tabular Foundation Models Using Induced Attention",
+    "author": "Salome Gobbi and Nicolas Atienza and Nicola Cancedda and Michael Arbel",
+    "venue": "arXiv preprint arXiv:2611.32504",
+    "year": "2026",
+    "month": "11",
+    "url": "https://arxiv.org/abs/2611.32504",
+    "type": "article",
+    "category": "preprint"
+  },
+  {
     "title": "On Generalization in Bilevel Least Squares with Overparameterized Neural Networks",
     "author": "Fares El Khoury and Edouard Pauwels and Samuel Vaiter and Michael Arbel",
     "venue": "arXiv preprint arXiv:2611.10803",
